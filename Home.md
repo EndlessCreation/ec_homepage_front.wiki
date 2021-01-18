@@ -2,5 +2,8 @@
 
 > 컴퓨터와 사람을 사랑하는 모임, Endless Creation 홈페이지입니다. 
 
-## Rules
+## 규칙
    * [그라운드 룰](https://github.com/EndlessCreation/EC_HomePage_Front/wiki/01.-Ground-Rules)
+
+
+## 아키텍처
