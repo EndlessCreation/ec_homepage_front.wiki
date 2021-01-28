@@ -4,6 +4,6 @@
 
 ## 규칙
    * [그라운드 룰](https://github.com/EndlessCreation/EC_HomePage_Front/wiki/01.-Ground-Rules)
-
+   * [커밋 스타일 가이드](https://github.com/EndlessCreation/ec_homepage_front/wiki/02.-Commit-Style-Guide)
 
 ## 아키텍처
